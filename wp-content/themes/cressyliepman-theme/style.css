@@ -103,7 +103,7 @@ header.wp-block-template-part.is-scrolled .cressy-site-header .wp-block-navigati
 	}
 }
 
-@media (max-width: 599px) {
+@media (max-width: 1024px) {
 	.cressy-site-header .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container {
 		flex-direction: column;
 		gap: 1.25rem;
@@ -118,9 +118,10 @@ header.wp-block-template-part.is-scrolled .cressy-site-header .wp-block-navigati
 	}
 }
 
-@media (max-width: 599px) {
+@media (max-width: 1024px) {
 	.cressy-site-header {
 		position: relative;
+		flex-wrap: nowrap !important;
 	}
 
 	.cressy-site-header .wp-block-navigation {
@@ -302,18 +303,6 @@ header.wp-block-template-part.is-scrolled .cressy-site-header .wp-block-image im
 	height: auto;
 }
 
-@media (max-width: 1024px) {
-	.cressy-site-footer .cl-footer-columns {
-		flex-direction: column;
-		gap: 2rem;
-	}
-
-	.cressy-site-footer .cl-footer-columns > .wp-block-column {
-		flex: 0 1 auto;
-		width: 100%;
-	}
-}
-
 .cressy-site-footer .cl-footer-cta {
 	text-align: right;
 }
@@ -390,16 +379,6 @@ header.wp-block-template-part.is-scrolled .cressy-site-header .wp-block-image im
 .cressy-site-footer .cl-footer-cta-button > .wp-block-button__link:hover::after,
 .cressy-site-footer .cl-footer-cta-button > .wp-block-button__link:focus-visible::after {
 	transform: translateX(4px);
-}
-
-@media (max-width: 782px) {
-	.cressy-site-footer .cl-footer-cta {
-		text-align: left;
-	}
-
-	.cressy-site-footer .cl-footer-cta-buttons {
-		justify-content: flex-start;
-	}
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2305,4 +2284,325 @@ main > .wp-block-post-content h2 {
   color: var(--wp--preset--color--accent);
   margin-top: 2.5rem;
   margin-bottom: 0.75rem;
+}
+
+/* Contact form (Formspree) */
+.cl-contact-page .cl-contact-form {
+	display: block;
+	width: 100%;
+}
+
+.cl-contact-page .cl-contact-name-row {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem;
+	margin-bottom: 1.25rem;
+}
+
+.cl-contact-page .cl-contact-field {
+	margin-bottom: 1.25rem;
+}
+
+.cl-contact-page .cl-contact-name-row .cl-contact-field {
+	margin-bottom: 0;
+}
+
+.cl-contact-page .cl-contact-form label,
+.cl-contact-page .cl-contact-help legend {
+	display: block;
+	margin-bottom: 0.5rem;
+	color: var(--wp--preset--color--soft);
+	font-family: var(--wp--preset--font-family--body);
+	font-size: 1.05rem;
+	font-weight: 700;
+	line-height: 1.4;
+}
+
+.cl-contact-page .cl-contact-required {
+	color: var(--wp--preset--color--primary);
+	font-size: 0.85rem;
+}
+
+.cl-contact-page .cl-contact-form input[type="text"]:not(.cl-contact-gotcha input),
+.cl-contact-page .cl-contact-form input[type="email"],
+.cl-contact-page .cl-contact-form textarea {
+	box-sizing: border-box;
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	padding: 0.9rem 1.1rem;
+	border: 1px solid var(--wp--preset--color--primary);
+	border-radius: 12px;
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--soft);
+	font-family: var(--wp--preset--font-family--body);
+	font-size: 1rem;
+	line-height: 1.5;
+	box-shadow: none;
+	transition: border-color 0.2s ease, outline-color 0.2s ease;
+}
+
+.cl-contact-page .cl-contact-form input::placeholder,
+.cl-contact-page .cl-contact-form textarea::placeholder {
+	color: color-mix(in srgb, var(--wp--preset--color--soft) 65%, var(--wp--preset--color--primary));
+	opacity: 1;
+}
+
+.cl-contact-page .cl-contact-form input[type="text"]:focus,
+.cl-contact-page .cl-contact-form input[type="email"]:focus,
+.cl-contact-page .cl-contact-form textarea:focus {
+	border-color: var(--wp--preset--color--accent);
+	background-color: var(--wp--preset--color--base);
+	outline: 2px solid var(--wp--preset--color--accent);
+	outline-offset: 2px;
+	box-shadow: none;
+}
+
+.cl-contact-page .cl-contact-form textarea {
+	min-height: 10rem;
+	resize: vertical;
+}
+
+.cl-contact-page .cl-contact-help {
+	margin: 0 0 1.25rem;
+	padding: 0;
+	border: 0;
+}
+
+.cl-contact-page .cl-contact-help legend {
+	width: 100%;
+	padding: 0;
+}
+
+.cl-contact-page .cl-contact-help-hint {
+	margin: -0.25rem 0 0.75rem;
+	color: var(--wp--preset--color--soft);
+	font-size: 0.9rem;
+	line-height: 1.4;
+}
+
+.cl-contact-page .cl-contact-pills {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+}
+
+.cl-contact-page .cl-contact-pill {
+	position: relative;
+	display: inline-flex;
+	margin: 0;
+	cursor: pointer;
+}
+
+.cl-contact-page .cl-contact-pill input {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	border: 0;
+	clip: rect(0, 0, 0, 0);
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+.cl-contact-page .cl-contact-pill span {
+	box-sizing: border-box;
+	display: inline-flex;
+	min-height: 44px;
+	align-items: center;
+	justify-content: center;
+	padding: 0.7rem 1.4rem;
+	border: 1.5px solid var(--wp--preset--color--primary);
+	border-radius: 999px;
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--soft);
+	font-family: var(--wp--preset--font-family--body);
+	font-size: 1.05rem;
+	font-weight: 700;
+	line-height: 1.3;
+	transition: transform 0.2s ease, color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.cl-contact-page .cl-contact-pill:has(input:checked) span,
+.cl-contact-page .cl-contact-pill input:checked + span {
+	border-color: var(--wp--preset--color--accent);
+	background-color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--base);
+}
+
+.cl-contact-page .cl-contact-pill:hover span {
+	transform: scale(1.04);
+}
+
+.cl-contact-page .cl-contact-pill input:focus-visible + span {
+	outline: 2px solid var(--wp--preset--color--accent);
+	outline-offset: 2px;
+}
+
+.cl-contact-page .cl-contact-choose-error,
+.cl-contact-page .cl-contact-submit-error {
+	margin: 0.75rem 0 0;
+	color: var(--wp--preset--color--primary);
+	font-size: 0.9rem;
+	line-height: 1.4;
+}
+
+.cl-contact-page .cl-contact-submit-error {
+	margin: 0.75rem 0 0;
+}
+
+.cl-contact-page .cl-contact-gotcha {
+	position: absolute;
+	left: -10000px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.cl-contact-page .cl-contact-submit {
+	display: inline-block;
+	width: auto;
+	padding: 0.75rem 2rem;
+	border: 0;
+	border-radius: 999px;
+	background-color: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--base);
+	font-family: var(--wp--preset--font-family--body);
+	font-size: 1.1rem;
+	font-weight: 700;
+	line-height: 1.5;
+	text-decoration: none;
+	cursor: pointer;
+	transition: transform 0.2s ease, color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cl-contact-page .cl-contact-submit:hover,
+.cl-contact-page .cl-contact-submit:focus-visible {
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--accent);
+	transform: scale(1.05);
+	box-shadow: 0 8px 20px color-mix(in srgb, var(--wp--preset--color--contrast) 20%, transparent);
+}
+
+.cl-contact-page .cl-contact-submit:focus-visible {
+	outline: 2px solid var(--wp--preset--color--accent);
+	outline-offset: 3px;
+}
+
+.cl-contact-page .cl-contact-submit:disabled {
+	cursor: wait;
+	opacity: 0.75;
+}
+
+.cl-contact-page .cl-contact-privacy {
+	margin: 0.75rem 0 0;
+	color: var(--wp--preset--color--soft);
+	font-size: 0.85rem;
+	line-height: 1.4;
+}
+
+.cl-contact-page .cl-contact-privacy a,
+.cl-contact-page .cl-contact-privacy a:visited {
+	color: var(--wp--preset--color--accent);
+	font-weight: 700;
+	text-decoration: underline;
+}
+
+.cl-contact-page .cl-contact-success {
+	margin-top: 1.25rem;
+	padding: 1.25rem 1.5rem;
+	border: 0;
+	border-left: 4px solid var(--wp--preset--color--accent);
+	border-radius: 12px;
+	background-color: color-mix(in srgb, var(--wp--preset--color--base) 94%, var(--wp--preset--color--primary));
+	color: var(--wp--preset--color--soft);
+}
+
+[hidden] {
+	display: none !important;
+}
+
+@media (max-width: 781px) {
+	.cl-contact-page .cl-contact-name-row {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 1.25rem;
+	}
+}
+
+/* Footer: tablet and in-between widths */
+@media (max-width: 1024px) {
+  .cressy-site-footer .cl-footer-columns {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.75rem 2rem;
+    align-items: start;
+  }
+  .cressy-site-footer .cl-footer-columns > .wp-block-column {
+    flex-basis: auto !important;
+    width: auto !important;
+    margin: 0 !important;
+    align-self: start;
+  }
+  .cressy-site-footer .cl-footer-brand,
+  .cressy-site-footer .cl-footer-project {
+    grid-column: 1 / -1;
+  }
+  .cressy-site-footer .cl-footer-cta,
+  .cressy-site-footer .cl-footer-cta-title,
+  .cressy-site-footer .cl-footer-cta-copy {
+    text-align: left !important;
+  }
+  .cressy-site-footer .cl-footer-cta-buttons {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .cressy-site-footer .cl-footer-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1024px) {
+	.wp-block-navigation__responsive-container-open:not(.always-shown) {
+		display: flex !important;
+	}
+
+	.wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) {
+		display: none !important;
+	}
+
+	.cressy-site-header .cl-menu-contact {
+		display: block !important;
+	}
+}
+
+@media (min-width: 600px) and (max-width: 1024px) {
+  .wp-block-navigation__responsive-container-open svg {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .cressy-site-header .wp-block-navigation__responsive-container-open {
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .cressy-site-header .wp-block-navigation__responsive-container-close svg {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .cressy-site-header .wp-block-navigation__responsive-container-close {
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    min-height: 44px;
+  }
 }
