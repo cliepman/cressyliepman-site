@@ -1,27 +1,27 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/css" href="https://cliepman.github.io/cressyliepman-site/main-sitemap.css"?>
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/css" href="https://cressyliepman.com/main-sitemap.css"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
-		<loc>https://cliepman.github.io/cressyliepman-site/</loc>
+		<loc>https://cressyliepman.com/</loc>
 		<lastmod>2026-12-21T19:31:07+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://cliepman.github.io/cressyliepman-site/work/</loc>
+		<loc>https://cressyliepman.com/work/</loc>
 		<lastmod>2026-12-21T19:33:22+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://cliepman.github.io/cressyliepman-site/services/</loc>
+		<loc>https://cressyliepman.com/services/</loc>
 		<lastmod>2026-12-21T19:34:01+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://cliepman.github.io/cressyliepman-site/contact/</loc>
+		<loc>https://cressyliepman.com/contact/</loc>
 		<lastmod>2026-12-21T19:57:48+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://cliepman.github.io/cressyliepman-site/faqs/</loc>
+		<loc>https://cressyliepman.com/faqs/</loc>
 		<lastmod>2026-12-21T19:58:35+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://cliepman.github.io/cressyliepman-site/privacy-policy/</loc>
+		<loc>https://cressyliepman.com/privacy-policy/</loc>
 		<lastmod>2026-12-22T18:18:59+00:00</lastmod>
 	</url>
 </urlset>

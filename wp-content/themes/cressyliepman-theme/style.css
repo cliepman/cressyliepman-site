@@ -257,6 +257,7 @@ header.wp-block-template-part.is-scrolled .cressy-site-header .wp-block-image im
 .cressy-site-header .cl-button > .wp-block-button__link:hover,
 .cressy-site-header .cl-button > .wp-block-button__link:focus-visible {
 	background-color: var(--wp--preset--color--accent);
+	border-color: var(--wp--preset--color--accent);
 	color: var(--wp--preset--color--base);
 	transform: scale(1.05);
 	box-shadow: 0 8px 20px color-mix(in srgb, var(--wp--preset--color--contrast) 25%, transparent);
@@ -270,7 +271,7 @@ header.wp-block-template-part.is-scrolled .cressy-site-header .wp-block-image im
 }
 
 .cressy-site-header .cl-button > .wp-block-button__link:focus-visible {
-	outline: 2px solid var(--wp--preset--color--base);
+	outline: 2px solid var(--wp--preset--color--accent);
 	outline-offset: 3px;
 }
 
@@ -2606,3 +2607,6 @@ main > .wp-block-post-content h2 {
     min-height: 44px;
   }
 }
+
+p, li, blockquote { text-wrap: pretty; }
+h1, h2, h3, h4, h5, h6 { text-wrap: balance; }

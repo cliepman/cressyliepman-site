@@ -3,6 +3,6 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://cliepman.github.io/cressyliepman-site/sitemap_index.xml
+Sitemap: https://cressyliepman.com/sitemap_index.xml
 # ---------------------------
 # END YOAST BLOCK
