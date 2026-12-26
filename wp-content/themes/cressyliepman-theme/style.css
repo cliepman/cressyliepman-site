@@ -350,8 +350,9 @@ header.wp-block-template-part.is-scrolled .cressy-site-header .wp-block-image im
 	border-radius: 999px;
 	background-color: var(--wp--preset--color--base);
 	color: var(--wp--preset--color--accent);
-	font-size: 1.15rem;
+	font-size: clamp(0.85rem, 2vw, 1.125rem);
 	font-weight: 700;
+	white-space: nowrap;
 	text-decoration: none;
 	outline: none;
 	box-shadow: 0 8px 20px color-mix(in srgb, var(--wp--preset--color--contrast) 25%, transparent);
@@ -532,7 +533,7 @@ header.wp-block-template-part.is-scrolled .cressy-site-header .wp-block-image im
 	padding-inline: clamp(1.5rem, 5vw, 4rem);
 }
 
-.cl-services > .wp-block-heading {
+.cl-services > h2.wp-block-heading {
 	margin-block: 0 2rem;
 	max-width: 32ch;
 	margin-inline: auto;
@@ -791,7 +792,10 @@ header.wp-block-template-part.is-scrolled .cressy-site-header .wp-block-image im
 }
 
 .cl-services-page-intro {
+	box-sizing: border-box;
 	width: 100%;
+	max-width: 64rem;
+	margin-inline: auto;
 	text-align: center;
 }
 
@@ -799,21 +803,34 @@ header.wp-block-template-part.is-scrolled .cressy-site-header .wp-block-image im
 	margin: 0;
 }
 
-.cl-services-intro-lead,
 .cl-services-intro-copy {
-	max-width: 1150px;
-	margin: 0 auto 1.75rem;
+	margin: 0 auto 1.25rem;
 	color: var(--wp--preset--color--soft);
-	font-size: 1.35rem;
+	font-size: 1.2rem;
 	line-height: 1.7;
 }
 
-.cl-services-intro-lead {
-	margin-top: 1.5rem;
+.cl-services-intro-title {
+	margin: 1.5rem 0 1.25rem;
+	color: var(--wp--preset--color--soft);
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: clamp(1.5rem, 3vw, 2rem);
+	line-height: 1.25;
+}
+
+@media (max-width: 1024px) {
+	.cl-services-page-intro {
+		max-width: none;
+		padding-inline: 1rem;
+	}
 }
 
 .cl-services-page-intro > .cl-services-intro-copy:last-child {
 	margin-bottom: 0;
+}
+
+.cl-services-page > .cl-services-page-intro + .cl-service-detail {
+	margin-block-start: 3rem;
 }
 
 .cl-services-page > .cl-service-detail,
@@ -2515,6 +2532,10 @@ main > .wp-block-post-content h2 {
 
 /* Footer: tablet and in-between widths */
 @media (max-width: 1024px) {
+  .cressy-site-footer .cl-footer-cta-button > .wp-block-button__link,
+  .cressy-site-footer .cl-footer-cta-button > .wp-block-button__link:visited {
+    padding-inline: 1.5rem;
+  }
   .cressy-site-footer .cl-footer-columns {
     display: grid !important;
     grid-template-columns: 1fr 1fr;
